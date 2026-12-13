@@ -28,6 +28,9 @@ test set is used only in Phase 7.
 └── README.md                                 # this file
 ```
 
+## Disclaimer:
+Following instructions were generated with Claude
+
 ## Requirements
 
 - Python 3.10, 3.11 or 3.12 (use a version supported by your TensorFlow release)
@@ -105,9 +108,3 @@ The full notebook takes roughly 30 to 45 minutes on a typical laptop CPU. Times 
 Random seeds are set to 42 for Python, NumPy, scikit-learn and TensorFlow. Results from
 scikit-learn models should repeat exactly. Neural network results can still vary slightly
 across machines and library versions.
-
-## Troubleshooting
-
-- **`ModuleNotFoundError`:** the virtual environment is not active or `pip install -r requirements.txt` did not finish.
-- **Dataset download fails:** check your internet connection; Keras caches the data in `~/.keras/datasets` after the first success.
-- **TensorFlow will not install:** use a Python version your TensorFlow release supports (see the TensorFlow install guide).
