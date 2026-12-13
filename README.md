@@ -29,7 +29,9 @@ test set is used only in Phase 7.
 ```
 
 ## Disclaimer:
-Following instructions were generated with Claude
+Following instructions were generated with Claude. 
+In theory, one should be able to just download the .ipynb file in say, Google Colab and run the file (where this project was created and worked on.) 
+I have tested it and it did work on my end.
 
 ## Requirements
 
